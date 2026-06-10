@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>命运游戏币</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-light light-one"></div>
+<div class="bg-light light-two"></div>
+<div class="bg-light light-three"></div>
+
+<div class="app">
+    <header>
+        <p class="sub-title">Decision Coin</p>
+        <h1>命运游戏币</h1>
+        <p class="desc">选择困难时，把决定交给这一枚硬币</p>
+    </header>
+
+    <main class="stage" id="stage">
+
+        <!-- 视频播放层 -->
+        <div class="video-layer" id="videoLayer">
+            <video id="introVideo" class="intro-video" preload="auto">
+                <source src="assets/coin-video.mp4" type="video/mp4">
+                你的浏览器不支持视频播放。
+            </video>
+
+            <div class="video-cover">
+                <div class="video-glow"></div>
+                <p>命运正在加载...</p>
+            </div>
+        </div>
+
+        <!-- 粒子光效 -->
+        <div class="particles">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <!-- 天空裂隙光效 -->
+        <div class="sky-gate" id="skyGate">
+            <div class="gate-core"></div>
+            <div class="gate-ring ring-one"></div>
+            <div class="gate-ring ring-two"></div>
+            <div class="gate-ring ring-three"></div>
+        </div>
+
+        <!-- 硬币落地光圈 -->
+        <div class="landing-circle" id="landingCircle"></div>
+
+        <!-- 硬币阴影 -->
+        <div class="coin-shadow" id="coinShadow"></div>
+
+        <!-- 游戏币 -->
+        <!-- 游戏币：修复版，最终只显示一个正面，不会出现倒着的字 -->
+        <div class="game-coin" id="gameCoin">
+            <div class="coin-side coin-final-face">
+                <div class="coin-ridge"></div>
+                <div class="coin-inner-ring"></div>
+                <div class="coin-symbol" id="coinSymbol">?</div>
+                <div class="coin-top-text">LUCK TOKEN</div>
+                <div class="coin-bottom-text">FATE COIN</div>
+                <div class="coin-star star-a">★</div>
+                <div class="coin-star star-b">★</div>
+            </div>
+        </div>
+
+        <div class="final-spark" id="finalSpark"></div>
+    </main>
+
+    <button id="flipBtn">抛硬币</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
